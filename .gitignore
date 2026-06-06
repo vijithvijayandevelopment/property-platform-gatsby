@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+public/
+.cache/
+
+# Environment
+.env
+.env.development
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Docker
+.gatsby/
+
+# OS files
+.DS_Store
+Thumbs.db
